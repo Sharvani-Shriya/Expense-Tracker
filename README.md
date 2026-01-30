@@ -20,7 +20,6 @@ A modern, responsive, and secure personal finance management application built w
 - **Frontend**: React 19, Tailwind CSS 4
 - **Backend/Database**: Firebase (Firestore, Auth)
 - **State Management**: React Hooks (useReducer, useContext)
-- **Charts**: Chart.js, React-Chartjs-2
 - **Build Tool**: Vite
 
 ## 🛠️ Getting Started
